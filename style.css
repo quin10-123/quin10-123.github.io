@@ -726,3 +726,6 @@ a.hobby:hover {
 @media (max-width: 480px) {
   .gallery-portrait { grid-template-columns: 1fr; }
 }
+
+/* Portrait photo inside a blog post: not taller than the screen */
+.post .figure img { max-height: 70vh; width: auto; max-width: 100%; margin: 0 auto; }
