@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SO-101 Robot Arm – Quinten Bongers</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="../index.html">Quinten Bongers</a>
+      <div class="nav-links">
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#hobbies">Hobbies</a>
+        <a href="../blog/index.html">Blog</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="detail">
+    <p class="label">Personal project · In progress</p>
+    <h1>Building an SO-101 robot arm</h1>
+    <p class="lead">A hardware engineer learning the software side of robotics, by building a robot arm from the ground up.</p>
+
+    <!-- Key facts at a glance -->
+    <div class="facts">
+      <div><span>Robot</span>SO-101 arm (LeRobot, Hugging Face)</div>
+      <div><span>Started</span>2026</div>
+      <div><span>Status</span>Assembled, next: calibration</div>
+    </div>
+
+    <figure class="figure figure-narrow">
+      <img src="../images/projects/so-101-arm/assembly-finished.jpg" alt="The fully assembled white 3D-printed SO-101 robot arm with its gripper, standing on a desk">
+      <figcaption>The fully assembled SO-101 arm, ready for its first commands.</figcaption>
+    </figure>
+
+    <!-- ===== WHY ===== -->
+    <h2>Why this project</h2>
+    <p>As a mechanical engineer, I am at home on the hardware side of robotics. I know the basics of the software side, but things like training policies, or simulating robots in MuJoCo and Isaac Sim, are still new to me. I want to understand them.</p>
+    <p>Understanding the software also makes me a better hardware engineer: it shows me how hardware choices affect the software, and the other way around.</p>
+
+    <div class="callout">
+      <p>To build a good robot, you need to understand both the hardware and the software.</p>
+    </div>
+
+    <!-- ===== THE ARM ===== -->
+    <h2>The SO-101 arm</h2>
+    <p>To learn this hands-on, I started building an SO-101: an open-source robot arm from Hugging Face's LeRobot project. It is made of 3D-printed parts and small servo motors, and it is designed to be used for exactly what I want to learn: controlling a robot and training it to do tasks.</p>
+
+    <!-- ===== BUILD ===== -->
+    <h2>Building it</h2>
+    <p>I 3D printed all the parts and assembled the arm joint by joint, from the base up to the gripper.</p>
+
+    <div class="gallery gallery-portrait">
+      <figure class="figure">
+        <img src="../images/projects/so-101-arm/printed-parts.jpg" alt="White 3D-printed parts of the robot arm on the print bed">
+        <figcaption>1. The 3D-printed parts.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="../images/projects/so-101-arm/assembly-in-progress.jpg" alt="The base and first arm segments assembled, with servo motors and screws on the desk">
+        <figcaption>2. The base and first joints.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="../images/projects/so-101-arm/assembly-almost-done.jpg" alt="The arm with all segments assembled except the gripper">
+        <figcaption>3. Almost done: only the gripper is missing.</figcaption>
+      </figure>
+      <figure class="figure">
+        <img src="../images/projects/so-101-arm/assembly-finished.jpg" alt="The finished arm with the gripper mounted">
+        <figcaption>4. Finished, with the gripper mounted.</figcaption>
+      </figure>
+    </div>
+
+    <!-- ===== NEXT STEPS ===== -->
+    <h2>Where it stands</h2>
+    <p>The arm itself is fully assembled. Now the software side begins:</p>
+    <ol class="phases">
+      <li>
+        <h5>Calibrate the motors</h5>
+        <p>Teach the software where each joint is, and what its limits are.</p>
+      </li>
+      <li>
+        <h5>First commands</h5>
+        <p>Send the first commands to the motors and get the arm moving.</p>
+      </li>
+      <li>
+        <h5>Simulation and training</h5>
+        <p>Work with MuJoCo and Isaac Sim, and train the first policies.</p>
+      </li>
+    </ol>
+    <p>I will update this page as the project progresses.</p>
+
+    <p><a href="../index.html#projects">← Back to all projects</a></p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="muted">© 2026 Quinten Bongers</p>
+    </div>
+  </footer>
+
+</body>
+</html>

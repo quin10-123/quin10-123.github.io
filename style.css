@@ -717,3 +717,12 @@ a.hobby:hover {
 @media (max-width: 480px) {
   .gallery-2 { grid-template-columns: 1fr; }
 }
+
+/* Portrait photos in a 2 x 2 grid, cropped to the same shape */
+.gallery-portrait { grid-template-columns: repeat(2, 1fr); }
+
+.gallery-portrait img { aspect-ratio: 3 / 4; object-fit: cover; }
+
+@media (max-width: 480px) {
+  .gallery-portrait { grid-template-columns: 1fr; }
+}
